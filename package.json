@@ -4,12 +4,31 @@
   "description": "A type-safe task tracker model in TypeScript",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "require": "./dist/src/index.js",
+      "default": "./dist/src/index.js"
+    },
+    "./spatial": {
+      "types": "./dist/spatial/spatial.d.ts",
+      "import": "./dist/spatial/spatial.js"
+    }
+  },
   "scripts": {
-    "typecheck": "tsc --noEmit",
-    "build": "tsc",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.spatial.json --noEmit",
+    "build": "tsc && tsc -p tsconfig.spatial.json",
     "example": "npm run build && node -e \"console.log(JSON.stringify(require('./dist/src').runExample(), null, 2))\""
   },
   "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@webspatial/core-sdk": "^2.0.0",
+    "@webspatial/react-sdk": "^2.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

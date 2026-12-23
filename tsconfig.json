@@ -9,5 +9,5 @@
     "outDir": "dist",
     "declaration": true
   },
-  "include": ["model.ts", "src/**/*.ts"]
+  "include": ["model.ts", "src/index.ts", "src/tracker.ts", "src/types.ts"]
 }

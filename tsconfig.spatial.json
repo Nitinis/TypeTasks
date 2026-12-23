@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "declaration": true,
+    "jsx": "react-jsx",
+    "jsxImportSource": "@webspatial/react-sdk",
+    "outDir": "dist/spatial",
+    "rootDir": "src"
+  },
+  "include": ["src/spatial.tsx", "src/tracker.ts", "src/types.ts"]
+}
