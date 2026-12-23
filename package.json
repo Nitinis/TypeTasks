@@ -1,10 +1,13 @@
 {
   "name": "typetasks",
   "version": "1.0.0",
-  "description": "A type-safe task model",
-  "main": "model.js",
+  "description": "A type-safe task tracker model in TypeScript",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
   "scripts": {
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "example": "npm run build && node -e \"console.log(JSON.stringify(require('./dist/src').runExample(), null, 2))\""
   },
   "devDependencies": {
     "typescript": "^5.0.0"
