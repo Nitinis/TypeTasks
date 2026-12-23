@@ -8,5 +8,5 @@
     "skipLibCheck": true,
     "outDir": "dist"
   },
-  "include": ["model.ts"]
+  "include": ["model.ts", "src/**/*.ts"]
 }
